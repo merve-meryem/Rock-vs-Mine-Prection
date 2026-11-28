@@ -130,3 +130,4 @@ All generated results are saved in the `results/` directory.
 ## Author
 
 Machine Learning and Artificial Neural Networks Project
+# Rock-vs-Mine-Prediction
